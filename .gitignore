@@ -1,0 +1,27 @@
+# Runtime data (real stock, PINs, session secrets) - never commit
+data/
+logs/
+*.pid
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.secret
+*_token
+*webhook*
+
+# Backups and caches
+*.bak
+*.bak-*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
